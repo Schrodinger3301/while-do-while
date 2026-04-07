@@ -1,4 +1,5 @@
 //do while
+//para acomentar varias linhas 
 const r = require('readline-sync'); 
 
 let nota;
