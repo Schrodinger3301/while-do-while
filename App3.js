@@ -13,7 +13,7 @@ do {
 let mediaDowhile = somaDowhile / 5;
 console.log("A média das nota/* s é de: " + mediaDowhile.toFixed(2)); */
 /*#################################################################################################
-//ATIVIDADE PASSADA PELO PROF/* ESSOR, PARA PRATICAR O USO DO WHILE E DO DOWHILE, PARA CALCULAR A MÉDIA DE 4 NOTAS,*/
+//ATIVIDADE PASSADA PELO PROFESSOR, PARA PRATICAR O USO DO WHILE E DO DOWHILE, PARA CALCULAR A MÉDIA DE 4 NOTAS,*/
 const r = require('readline-sync');
 
 let soma = 0;
